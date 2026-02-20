@@ -30,16 +30,11 @@ dev.db
 stellar_insights.db
 
 # Environment files - NEVER commit!
-.env
-.env.local
 .env.*.local
-.env.production
-.env.development
 
 # ============================================
 # IDE and Editor files
 # ============================================
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -77,3 +72,4 @@ temp/
 # Project specific
 # ============================================
 requirements.md
+config.bat
